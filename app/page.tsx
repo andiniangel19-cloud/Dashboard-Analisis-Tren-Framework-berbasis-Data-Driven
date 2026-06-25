@@ -2,23 +2,22 @@ import { ChartTren } from '../components/ChartTren';
 
 export default function Home() {
   return (
-    <main className="min-h-screen p-10 bg-gray-50">
-      <h1 className="text-3xl font-bold mb-2">Laporan Tren Framework 2026</h1>
-      <p className="mb-8 text-gray-600 italic">Data Real-time: GitHub API Stargazers Count</p>
-      
-      <div className="max-w-4xl">
+    <main className="min-h-screen p-8 bg-gray-50">
+      <div className="max-w-6xl mx-auto">
+        <h1 className="text-2xl font-bold mb-1">Analisis Tren Framework 2026</h1>
+        <p className="text-gray-500 mb-8">Data real-time yang ditarik langsung dari GitHub API.</p>
+        
         <ChartTren />
-      </div>
 
-      <div className="mt-10 grid md:grid-cols-2 gap-6">
-        <div className="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500">
-          <h2 className="font-bold text-blue-800">Analisis Frontend</h2>
-          <p>Dinamika pasar didorong oleh adopsi Next.js yang masif. Efisiensi ekosistem React tetap menjadi pilar utama.</p>
-        </div>
-        <div className="bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
-          <h2 className="font-bold text-green-800">Analisis Backend</h2>
-          <p>Framework yang stabil seperti Express dan Laravel masih memegang kendali untuk kebutuhan aplikasi enterprise.</p>
-        </div>
+        <section className="mt-12 bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
+          <h2 className="font-bold text-lg mb-2">Kesimpulan Analisis</h2>
+          <p className="text-gray-600 text-sm leading-relaxed">
+            Berdasarkan data 10 framework teratas di GitHub, terlihat adanya dominasi yang kuat pada ekosistem JavaScript untuk kebutuhan 
+            Frontend, sementara Backend menunjukkan diversifikasi yang lebih tinggi antara ekosistem Node.js, Python, dan PHP. 
+            Analisis ini didasarkan pada metrik *stargazers* sebagai indikator popularitas komunitas dan *forks* sebagai indikator 
+            adopsi teknis di lapangan.
+          </p>
+        </section>
       </div>
     </main>
   );
